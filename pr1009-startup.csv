@@ -1,0 +1,5 @@
+run,milestone,elapsed_seconds
+Serial initialization,Initial weight sync complete,876.3043930530548
+Serial initialization,First optimizer update complete,1263.442461013794
+Parallel initialization,Initial weight sync complete,722.0302278995514
+Parallel initialization,First optimizer update complete,1209.913353919983
